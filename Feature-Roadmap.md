@@ -31,7 +31,7 @@
       * More easily update their email mailing list preferences
       * Ability to link their Discord account, for future features and integration with the Unigames Discord Bot and Server.
 
-## Known Issues
+## Current Known Issues
 
 * Some member names may be incorrect as a result of the backend change to what names are stored.
   * Names can be updated when your membership is renewed, or Committee can correct them manually upon request.
@@ -39,7 +39,20 @@
   * Library text search is currently not "fuzzy" (i.e. it will not tolerate any misspellings.)
   * Due to the complicated nature of the syntax-search feature, there are probably bugs that I haven't found. Please report all bugs to the #tech-support channel in the Discord.
   * There is currently no syntax guide for the advanced search options. This will be added soon.
-  * There is currently no advanced search dialog. This will be added soon.
+  * There is currently no library advanced search form / dialog. This will be added soon.
 * Some elements may not respect light / dark mode, and some visual glitches may occur.
 
 Any issues discovered can be reported to the #tech-support channel in the Discord.
+
+## Upcoming Features
+Note: Features listed here are subject to change, and are not necessarily listed in order of priority.
+
+- Library search syntax guide and advanced search dialog.
+- A borrowing strikes system for the Library.
+- A way for the Librarian to better control when items are borrowable (e.g. to restrict borrowing before a Camp)
+- Website x Discord Bot Integrations
+  - Posting news / minutes in the Discord
+  - Members can opt in to Discord message reminders about library items
+- A way to determine if the clubroom is open
+- A way to send messages to the clubroom (e.g. to request to be let in to Cameron Hall.)
+- Committee Gatcha
