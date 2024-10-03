@@ -1,3 +1,8 @@
+# Need to complete before release
+
+- Setup Celery, to handle email notifications
+- Rework email templates
+
 # Completed Features
 
 * Entire Website Redesign
@@ -25,3 +30,16 @@
       * Update their email address
       * More easily update their email mailing list preferences
       * Ability to link their Discord account, for future features and integration with the Unigames Discord Bot and Server.
+
+## Known Issues
+
+* Some member names may be incorrect as a result of the backend change to what names are stored.
+  * Names can be updated when your membership is renewed, or Committee can correct them manually upon request.
+* Library Search
+  * Library text search is currently not "fuzzy" (i.e. it will not tolerate any misspellings.)
+  * Due to the complicated nature of the syntax-search feature, there are probably bugs that I haven't found. Please report all bugs to the #tech-support channel in the Discord.
+  * There is currently no syntax guide for the advanced search options. This will be added soon.
+  * There is currently no advanced search dialog. This will be added soon.
+* Some elements may not respect light / dark mode, and some visual glitches may occur.
+
+Any issues discovered can be reported to the #tech-support channel in the Discord.
