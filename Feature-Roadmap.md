@@ -1,11 +1,10 @@
 # Need to complete before release
 
-- Add UCC email settings
 - Rework email templates
 - Set up tasks for emailing receipts
 - Deploy to unigames.ucc.asn.au
 - Set up Lich on new deployment
-- Change bot linking to new deployment url
+- Change Discord linking URL to new deployment url
 
 # Completed Features
 
