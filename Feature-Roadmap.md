@@ -1,7 +1,3 @@
-# Need to complete before release
-
-- Set up Lich on new deployment
-
 # Completed Features
 
 * Entire Website Redesign
