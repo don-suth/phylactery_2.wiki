@@ -32,13 +32,13 @@
   * Names can be updated when your membership is renewed, or Committee can correct them manually upon request.
 * Library Search
   * Library text search is currently not "fuzzy" (i.e. it will not tolerate any misspellings.)
-  * Due to the complicated nature of the syntax-search feature, there are probably bugs that I haven't found. Please report all bugs to the #tech-support channel in the Discord.
+  * Due to the complicated nature of the syntax-search feature, there are probably bugs that I haven't found. Please report all bugs to a Committee member / Webkeeper in the Discord.
   * There is currently no syntax guide for the advanced search options. This will be added soon.
   * There is currently no library advanced search form / dialog. This will be added soon.
 * Some elements may not respect light / dark mode, and some visual glitches may occur.
 * Emailing out news / minutes / blogposts is not currently functional.
 
-Any issues discovered can be reported to the #tech-support channel in the Discord.
+Any issues discovered can be reported to a Committee member / Webkeeper in the Discord.
 
 ## Upcoming Features
 Note: Features listed here are subject to change, and are not necessarily listed in order of priority.
