@@ -1,7 +1,5 @@
 # Need to complete before release
 
-- Rework email templates
-- Set up tasks for emailing receipts
 - Deploy to unigames.ucc.asn.au
 - Set up Lich on new deployment
 - Change Discord linking URL to new deployment url
@@ -44,6 +42,7 @@
   * There is currently no syntax guide for the advanced search options. This will be added soon.
   * There is currently no library advanced search form / dialog. This will be added soon.
 * Some elements may not respect light / dark mode, and some visual glitches may occur.
+* Emailing out news / minutes / blogposts is not currently functional.
 
 Any issues discovered can be reported to the #tech-support channel in the Discord.
 
