@@ -1,8 +1,6 @@
 # Need to complete before release
 
-- Deploy to unigames.ucc.asn.au
 - Set up Lich on new deployment
-- Change Discord linking URL to new deployment url
 
 # Completed Features
 
