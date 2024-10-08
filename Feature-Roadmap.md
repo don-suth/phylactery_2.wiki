@@ -1,7 +1,11 @@
 # Need to complete before release
 
-- Setup Celery, to handle email notifications
+- Add UCC email settings
 - Rework email templates
+- Set up tasks for emailing receipts
+- Deploy to unigames.ucc.asn.au
+- Set up Lich on new deployment
+- Change bot linking to new deployment url
 
 # Completed Features
 
