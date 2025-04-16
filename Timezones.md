@@ -9,6 +9,11 @@ The [timezone guide](https://docs.djangoproject.com/en/5.2/topics/i18n/timezones
 
 But that can be a little dense, so here's a cheat sheet.
 
+### The Golden Rule:
+
+Never call `.date()` on a datetime object.  
+If you wish to convert a datetime to a date object, use `timezone.localdate(value)` instead, as that will take the timezone conversion into account.
+
 ### Cheat Sheet
 
 #### I want to convert a `datetime` object into a `date` object.
@@ -19,7 +24,7 @@ Do NOT use `datetime_obj.date()`, as that will ignore the timezone information.
 #### I want to work out what tomorrow's date will be.
 
 Use `timezone.localdate() + datetime.timedelta(days=1)`.  
-Do NOT use `timezone.now().date()`
+Do NOT use `timezone.now().date() + datetime.timedelta(days=1)`
 
 #### I have a model with a `DateTimeField`, and want to see if that field is in the past or future.
 
