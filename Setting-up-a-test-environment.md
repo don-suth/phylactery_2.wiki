@@ -46,4 +46,9 @@ Redis is a fast key/value storage system, which is used by phylactery to talk to
 
 ### Configuration
 
-<todo>
+#### Creating a superuser
+Probably make a dedicated command for this
+
+#### Initialise some redis keys
+Particulatly the door status, timestamp, gatekeeper
+
