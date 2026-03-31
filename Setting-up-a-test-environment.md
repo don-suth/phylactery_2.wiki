@@ -38,7 +38,7 @@ Redis is a fast key/value storage system, which is used by phylactery to talk to
 
 ### Create a python virtual environment
 
-<todo>
+
 
 ### Install requirements
 
@@ -46,9 +46,23 @@ Redis is a fast key/value storage system, which is used by phylactery to talk to
 
 ### Configuration
 
+#### Create a .env file
+
+Create a .env file, and put something in it for `DISCORD_SECRET`.
+
 #### Creating a superuser
-Probably make a dedicated command for this
+
+- `python manage.py createsuperuser`
+- Log in to the admin and manually add a Membership, Webkeeper role, and Superuser role.
+- Re-kick the "sync permissions"
+- ????
+- Done?
+
+Maybe make a command to do this as well?
 
 #### Initialise some redis keys
-Particulatly the door status, timestamp, gatekeeper
+
+- Door status
+- Door timestamp
+- Door gatekeeper
 
